@@ -1,9 +1,9 @@
-#StrikeForce (A bistoyek RIC research project)
+# StrikeForce (A bistoyek RIC research project)
 ---
 
 **StrikeForce** research project is a dedicated research environment focused on evaluating multi-agent systems as an alternative approach to centralized computational architectures. The core objective of the lab is to investigate whether distributing decision‐making across independent processing units-where each agent functions with its own dedicated processor and communicates directly with other agents-can offer tangible benefits over traditional, centralized systems.
 
-In this framework, each agent acts as an autonomous decision-maker operating in parallel with others. This distributed model aims to mitigate some of the limitations inherent in large-scale centralized computing, such as scalability constraints and single-point failures. By assigning a separate processing unit to each “game participant,” the lab seeks to explore how inter-agent communication networks—designed to operate without reliance on a vast centralized infrastructure-can enhance system performance and resilience.
+In this framework, each agent acts as an autonomous decision-maker operating in parallel with others. This distributed model aims to mitigate some of the limitations inherent in large-scale centralized computing, such as scalability constraints and single-point failures. By assigning a separate processing unit to each “game participant,” the lab seeks to explore how inter-agent communication networks-designed to operate without reliance on a vast centralized infrastructure-can enhance system performance and resilience.
 
 The research at StrikeForce project is pursued through a rigorous combination of theoretical modeling and practical simulation. Key areas of study include:
 
